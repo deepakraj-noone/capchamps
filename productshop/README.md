@@ -32,8 +32,10 @@ Learn more at https://cap.cloud.sap/docs/get-started/.
 
 - It will add the data in the csv file inside data folder of db. db-->data-->csv
 
-## cds watch
+## cds watch or npm start
 
 - start the server and listen to your file changes.
 
-## Commit
+## namespace
+
+- unique name to application to differential various white labels but DB structure would be same.
