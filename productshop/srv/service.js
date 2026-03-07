@@ -5,4 +5,8 @@ module.exports = cds.service.impl(async function(srv){
         console.log(req.data.input);
         return `Hello ${req.data.input}`;
     });
+
+    srv.on('addNums', req=>{
+        return req.data.num1+req.data.num2;
+    });
 })
