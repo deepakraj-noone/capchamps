@@ -1,5 +1,5 @@
 @protocol: 'rest'
-service product {
+service product2 {
     function printhelloworld (input: String) returns String;
 
     function talkToSam (input: String) returns String;
