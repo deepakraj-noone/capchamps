@@ -24,4 +24,16 @@ File or Folder | Purpose
 
 Learn more at https://cap.cloud.sap/docs/get-started/.
 
+# Product Shop Application Details
+
+# Commands to use
+
+## cds add data
+
+- It will add the data in the csv file inside data folder of db. db-->data-->csv
+
+## cds watch
+
+- start the server and listen to your file changes.
+
 ## Commit
